@@ -1,0 +1,145 @@
+* {
+    margin: 0 auto;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    height: 110px;
+}
+
+.titulo1 h1 {
+    color: #FE5F2F;
+    text-shadow: 1px 1px 2px #FE8330;
+}
+
+.header {
+    text-align: center;
+    padding: 10px;
+    height: 150px;
+    justify-content: center;
+    align-items: center;
+}
+
+nav {
+    margin-left: 30%;
+    color: #FE8330;
+}
+
+.menu li {
+    list-style: none;
+    position: relative;
+    float: left;
+    text-decoration: none;
+    color: #FE8330;
+}
+
+.menu li a {
+    text-decoration: none;
+    padding: 5px 20px;
+    display: block;
+    margin-right: 15px;
+    color: #FE8330;
+    background-color: white;
+}
+
+.menu li a:hover {
+    background: rgb(254, 95, 47);
+    background: linear-gradient(90deg, rgba(254, 95, 47, 1) 0%, rgba(254, 131, 48, 1) 100%);
+    color: white;
+    text-decoration: none;
+}
+
+.banner {
+    display: block;
+    height: 300px;
+    width: 1518px;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.produtos {
+    height: 1000px;
+    overflow: hidden;
+    text-align: center;
+    display: block;
+}
+
+table {
+    border-spacing: 20px;
+    border-collapse: separate;
+    background-color: #FE8330;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    background-color: white;
+}
+
+h1 {
+    color: white;
+    text-shadow: 1px 1px 2px #FE5F2F;
+}
+
+h2,
+h3,
+h4 {
+    color: #FE8330;
+    text-shadow: 1px 1px 2px #FE5F2F;
+}
+
+figcaption {
+    color: #FE5F2F;
+}
+
+.botão_tabela {
+    width: 100px;
+    padding: 10px;
+    background-color: white;
+    color: #FE8330;
+    border: 1px solid #FE8330;
+}
+
+.botão_tabela:hover {
+    background: rgb(254, 95, 47);
+    background: linear-gradient(90deg, rgba(254, 95, 47, 1) 0%, rgba(254, 131, 48, 1) 100%);
+    color: white;
+}
+
+.botão_ver_mais {
+    width: 250px;
+    padding: 10px;
+    background-color: white;
+    color: #FE8330;
+    border: 1px solid #FE8330;
+}
+
+.botão_ver_mais:hover {
+    background: rgb(254, 95, 47);
+    background: linear-gradient(90deg, rgba(254, 95, 47, 1) 0%, rgba(254, 131, 48, 1) 100%);
+    color: white;
+}
+
+footer {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    height: 130px;
+}
+
+.titulo1 h1 {
+    color: #FE5F2F;
+    text-shadow: 1px 1px 2px #FE8330;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
